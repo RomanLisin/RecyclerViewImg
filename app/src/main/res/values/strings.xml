@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RecyclerViewImg</string>
+    <string name="animals">Животные</string>
+    <string name="badger">Барсук</string>
+    <string name="mammals">Тип: Млекопитающие</string>
+    <string name="age">Возраст: 3</string>
+</resources>
